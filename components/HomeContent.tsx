@@ -5,6 +5,7 @@ import Lab from "@/components/sections/Lab";
 import Stack from "@/components/sections/Stack";
 import Notes from "@/components/sections/Notes";
 import Contact from "@/components/sections/Contact";
+import CurrentYear from "@/components/ui/CurrentYear";
 import type { JournalEntryMeta } from "@/lib/journal-meta";
 
 // The home page's section stack.
@@ -29,7 +30,7 @@ export default function HomeContent({
       <hr className="divider" />
       <Contact />
       <div style={{ marginTop: 40, textAlign: "center" }} className="font-mono text-[13px] tracking-[-0.2px] faint">
-        — © 2026 Anoopchandra Parampalli —
+        — © <CurrentYear /> Anoopchandra Parampalli —
       </div>
     </>
   );

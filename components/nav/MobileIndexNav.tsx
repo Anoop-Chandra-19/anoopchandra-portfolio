@@ -1,6 +1,7 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
 import { NAV_ITEMS, useActiveSection, useSectionJump } from "@/hooks/useActiveSection";
+import CurrentYear from "@/components/ui/CurrentYear";
 
 /** Mobile chrome (≤900px): a floating "index" chip that opens a full-screen
     notebook index. Replaces the old bottom dock — the dock crowded seven
@@ -156,7 +157,7 @@ export default function MobileIndexNav() {
             })}
           </ul>
           <div className="font-mono faint text-[9.5px] tracking-[1.5px] text-center mt-[14px]">
-            — © 2026 Anoopchandra Parampalli —
+            — © <CurrentYear /> Anoopchandra Parampalli —
           </div>
         </div>
       )}

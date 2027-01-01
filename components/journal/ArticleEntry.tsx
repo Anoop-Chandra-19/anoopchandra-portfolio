@@ -11,6 +11,7 @@ import FootnoteSheet from "@/components/journal/FootnoteSheet";
 import ReadingProgress from "@/components/journal/ReadingProgress";
 import SectionRail from "@/components/journal/SectionRail";
 import BackLink from "@/components/ui/BackLink";
+import CurrentYear from "@/components/ui/CurrentYear";
 import Label from "@/components/ui/Label";
 import Pill from "@/components/ui/Pill";
 import { imageDims } from "@/lib/image-dims";
@@ -173,7 +174,7 @@ export default function ArticleEntry({
               )}
             </div>
             <div className="mt-8.5 font-mono text-caption text-ink-faint text-center">
-              ✦ © 2026 {AUTHOR} · journal ✦
+              ✦ © <CurrentYear /> {AUTHOR} · journal ✦
             </div>
           </footer>
         </div>
