@@ -10,6 +10,7 @@ import {
 } from "@/lib/journal-meta";
 import BackLink from "@/components/ui/BackLink";
 import Button from "@/components/ui/Button";
+import CurrentYear from "@/components/ui/CurrentYear";
 import Label from "@/components/ui/Label";
 import Pill from "@/components/ui/Pill";
 import type { Sort, SortKey } from "@/components/journal/JournalFilterSheet";
@@ -485,7 +486,7 @@ export default function JournalIndex({
       </div>
 
       <div style={{ marginTop: 40, textAlign: "center" }} className="font-mono text-[13px] tracking-[-0.2px] faint">
-        — © 2026 Anoopchandra Parampalli · journal —
+        — © <CurrentYear /> Anoopchandra Parampalli · journal —
       </div>
     </main>
   );
